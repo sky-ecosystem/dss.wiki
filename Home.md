@@ -2,8 +2,24 @@
 
 There are three auction types in the dai system, the _collateral auction_ (`flip`-auction), the _debt auction_ (`flop`-auction) and the surplus auction (`flap`-auction). 
 
-## Flap
+## Flap - surplus auction
 
-Flap is the simplest of the auctions, where surplus Dai is sold for MKR. Bidders complete for `lot` amount of Dai for increasing `bid` amounts of MKR.
+Flap is the simplest of the auctions, where surplus Dai is sold for MKR. Bidders complete for `lot` amount of Dai with increasing `bid` amounts of MKR.
 
 ![Flap](https://user-images.githubusercontent.com/5028/45409672-f465f280-b6c3-11e8-910a-5316a2b39309.png)
+
+## Flop - debt auction
+
+Sell (mint) MKR for Dai. 
+
+Bidders complete for bid amount of Dai with decreasing `lot` amounts of MKR.
+
+![Flop](https://user-images.githubusercontent.com/5028/45409906-94bc1700-b6c4-11e8-9c11-06522211cc02.png)
+
+## Flip - collateral auction
+
+Sell (liquidated) Gem for Dai
+
+In the tend phase bidders compete for increasing amounts (bid) of Gem. Once tab amount of Dai has been raised the auction moves to the dent phase. In the dent phase bidders can compete for decreasing amounts (lot) of Gem for tab amount of Dai.
+
+![Flip](https://user-images.githubusercontent.com/5028/45410063-f8464480-b6c4-11e8-9109-d5a281973272.png)

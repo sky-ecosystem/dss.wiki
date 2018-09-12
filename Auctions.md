@@ -8,16 +8,12 @@ Flap is the simplest of the auctions, where surplus Dai is sold for MKR. Bidders
 
 ## Flop - debt auction
 
-Sell (mint) MKR for Dai. 
-
 Bidders complete for bid amount of Dai with decreasing `lot` amounts of MKR.
 
 [![Flop](https://user-images.githubusercontent.com/5028/45409906-94bc1700-b6c4-11e8-9c11-06522211cc02.png)](https://user-images.githubusercontent.com/5028/45409906-94bc1700-b6c4-11e8-9c11-06522211cc02.png)
 
 ## Flip - collateral auction
 
-Sell (liquidated) Gem for Dai
+In the `tend`-phase bidders compete for increasing amounts (bid) of Gem. Once `tab` amount of Dai has been raised the auction moves to the `dent`-phase. During the `dent`-phase bidders can compete for decreasing amounts (`lot`) of Gem for tab amount of Dai. Forfeited Gem is returned to the liquidated Urn.
 
-In the tend phase bidders compete for increasing amounts (bid) of Gem. Once tab amount of Dai has been raised the auction moves to the dent phase. In the dent phase bidders can compete for decreasing amounts (lot) of Gem for tab amount of Dai.
-
-[![Flip](https://user-images.githubusercontent.com/5028/45410063-f8464480-b6c4-11e8-9109-d5a281973272.png)](https://user-images.githubusercontent.com/5028/45410063-f8464480-b6c4-11e8-9109-d5a281973272.png)
+[![Flip](https://user-images.githubusercontent.com/5028/45414249-04cf9a80-b6cf-11e8-8a30-9c55a74ed178.png)](https://user-images.githubusercontent.com/5028/45414249-04cf9a80-b6cf-11e8-8a30-9c55a74ed178.png)

@@ -1,6 +1,4 @@
-# Auctions
-
-There are three auction types in the dai system, the _collateral auction_ (`flip`-auction), the _debt auction_ (`flop`-auction) and the surplus auction (`flap`-auction). Flap and Flop auctions are initiated by the [Vow](). Collateral auctions are initiated by the [Cat]().
+There are three auction types in the dai system, the _collateral auction_ (`flip`-auction), the _debt auction_ (`flop`-auction) and the surplus auction (`flap`-auction). Flap and Flop auctions are initiated by the [Vow](https://github.com/makerdao/dss/wiki/Vow). Collateral auctions are initiated by the [Cat](https://github.com/makerdao/dss/wiki/Cat).
 
 ## Flap - surplus auction
 

@@ -1,4 +1,4 @@
-The Vow reconciles system surplus, which is accumulated from the [Vat]() via `fold`, proceeds from collateral auctions, and bad debt, which is added to the sin queue when CDP's are liquidated via `fess`.
+The Vow reconciles system surplus, which is accumulated from the [Vat]() via `fold`, Dai proceeds from collateral auctions, and bad debt, which is added to the sin queue when CDP's are liquidated via `fess`.
 
 * `Sin` - total queued debt
 * `Woe` - pre-auction (bad) debt

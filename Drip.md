@@ -1,7 +1,5 @@
 TODO
 
-Drip is called with every [frob](https://github.com/makerdao/dss/wiki/Cat)
-
 * repo
 * tax
 * rate

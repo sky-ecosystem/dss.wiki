@@ -1,4 +1,4 @@
-The Cat is responsible for confiscating unsafe Urns (`bite`) and processing siezed collateral via auction (`flip`).
+The Cat is responsible for confiscating unsafe Urns (`bite`) and processing seized collateral via auction (`flip`).
 
 When an Urn is below its liquidation ratio (unsafe), `bite` will zero CDP balances. The outstanding debt (`art`) is added to the [Vow](https://github.com/makerdao/dss/wiki/Vow) sin-queue and the locked collateral (`ink`) is moved to the Cat.
 

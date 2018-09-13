@@ -1,1 +1,7 @@
+Users can add and remove collateral to and from the system via an appropriate Join adapter. 
+
+`Join` moves collateral from a user to the adapter and increments the users `gem` balance for the corresponding Ilk. `Exit` returns collateral to the user and decrements the users `gem` balance.
+
+Move adapters provide a mechanism for permissioned modules to manipulate gem balances via the protected `flux`. Move adapters are the mechanism by which the [Cat](https://github.com/makerdao/dss/wiki/Cat) and [Flipper](https://github.com/makerdao/dss/wiki/Auctions) contracts process seized Gem.
+
 [![Gem](https://user-images.githubusercontent.com/5028/45415274-61cc5000-b6d1-11e8-8c88-af31668f344c.png)](https://user-images.githubusercontent.com/5028/45415274-61cc5000-b6d1-11e8-8c88-af31668f344c.png)

@@ -1,4 +1,4 @@
-The Vat is unsuitable for use by untrusted actors. External users interact with the system via trusted modules which apply encapsulated business logic before accessing the Vat.
+The core CDP, Dai, and collateral state is kept in the Vat. The Vat has no external dependencies and maintains the central "Accounting Invariants" of Dai. It is unsuitable for use by untrusted actors. External users interact with the system via trusted modules which apply encapsulated business logic before accessing vat functions.
 
 * [Pit](https://github.com/makerdao/dss/wiki/Pit)  - `tune`
 * [Cat](https://github.com/makerdao/dss/wiki/Cat)  - `grab`

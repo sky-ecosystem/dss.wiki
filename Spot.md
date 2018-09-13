@@ -1,4 +1,4 @@
-Spotters are configured with `pip`, a medianized price feed address, and `mat`, a liquidation ratio. Poking the spotter will read the latest price `val` from the `pip` and update the `spot` (`val / mat`) for the corresponding Ilk. 
+Spotters are configured with `pip`, a medianized price feed, and `mat`, a liquidation ratio. Poking the spotter will read the latest price `val` from the `pip` and update the `spot` (`val / mat`) for the corresponding Ilk. 
 
 * `mat` - liquidation ratio
 * `pip` - medianizer address

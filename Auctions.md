@@ -1,5 +1,19 @@
 There are three auction types in the dai system, the _collateral auction_ (`flip`-auction), the _debt auction_ (`flop`-auction) and the surplus auction (`flap`-auction). Flap and Flop auctions are initiated by the [Vow](https://github.com/makerdao/dss/wiki/Vow). Collateral auctions are initiated by the [Cat](https://github.com/makerdao/dss/wiki/Cat).
 
+Auction risk parameters:
+
+* `beg` - minimum bid increase
+* `ttl` - bid duration
+* `tau` - auction duration
+
+Bid parameters
+
+* `lot` - amount for sale
+* `bid` - amount paid
+* `guy` - highest bidder
+* `tic` - bid expiry
+* `end` - auction expiry
+
 ## Flap - surplus auction
 
 Flap is the simplest of the auctions, where surplus Dai is sold for MKR. Bidders complete for `lot` amount of Dai with increasing `bid` amounts of MKR.

@@ -14,7 +14,7 @@ Bidders complete for `bid` amount of Dai with decreasing `lot` amounts of MKR.
 
 ## Flip - collateral auction
 
-In the `tend`-phase bidders compete for increasing amounts (bid) of Gem. Once `tab` amount of Dai has been raised the auction moves to the `dent`-phase. 
+In the `tend`-phase bidders compete for increasing `bid` amounts of Gem. Once `tab` amount of Dai has been raised the auction moves to the `dent`-phase. 
 
 During the `dent`-phase bidders can compete for decreasing `lot` amounts of Gem for `tab` amount of Dai. Forfeited Gem is returned to the liquidated Urn.
 

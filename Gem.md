@@ -1,4 +1,4 @@
-Users can add and remove collateral to and from the system via an appropriate Join adapter. 
+Users can add and remove collateral (`Gem`) to and from the system via an appropriate Join adapter. 
 
 `Join` moves collateral from a user to the adapter and increments the users `gem` balance for the corresponding Ilk. `Exit` returns collateral to the user and decrements the users `gem` balance.
 

@@ -4,7 +4,7 @@ The Vow reconciles system surplus, which is accumulated from the [Vat]() via `fo
 * `Woe` - pre-auction (bad) debt
 * `Ash` - on-auction debt
 * `Joy` - vow Dai balance
-* `Awe` - total debt, Sin + Woe + Ash
+* `Awe` - total bad debt, Sin + Woe + Ash
 * `wait` - sin queue delay
 * `sump` - flop lot size
 * `bump` - flap lot size

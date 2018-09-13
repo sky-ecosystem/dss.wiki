@@ -1,4 +1,4 @@
-The Vow reconciles _system surplus_, which is accumulated from the [Vat](https://github.com/makerdao/dss/wiki/Vat) via `fold`, _dai proceeds_ from [collateral auctions](https://github.com/makerdao/dss/wiki/Auctions), and _bad debt_, which is added to the sin queue when CDP's are [liquidated](https://github.com/makerdao/dss/wiki/Cat) via `fess`.
+The Vow reconciles _system surplus_, which is accumulated from the [Vat](https://github.com/makerdao/dss/wiki/Vat) via `fold`, _dai proceeds_ from [collateral auctions](https://github.com/makerdao/dss/wiki/Fuss), and _bad debt_, which is added to the sin queue when CDP's are [liquidated](https://github.com/makerdao/dss/wiki/Cat) via `fess`.
 
 * `Sin` - total queued debt
 * `Woe` - pre-auction (bad) debt

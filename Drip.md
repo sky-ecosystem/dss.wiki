@@ -5,4 +5,4 @@ TODO
 * rate
 * rho
 
-[![Drip](https://user-images.githubusercontent.com/5028/45462752-3abb6000-b75d-11e8-9e16-52caa015144b.png)](https://user-images.githubusercontent.com/5028/45462752-3abb6000-b75d-11e8-9e16-52caa015144b.png)
+[![Drip](https://user-images.githubusercontent.com/5028/45463010-7acf1280-b75e-11e8-9ff7-f2171f2cdc43.png)](https://user-images.githubusercontent.com/5028/45463010-7acf1280-b75e-11e8-9ff7-f2171f2cdc43.png)

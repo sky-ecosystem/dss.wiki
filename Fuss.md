@@ -24,7 +24,7 @@ Flap is the simplest of the auctions, where surplus Dai is sold for MKR. Bidders
 
 ## Flop - debt auction
 
-Bidders complete for `bid` amount of Dai with decreasing `lot` amounts of MKR.
+Bidders complete for `bid` amount of MKR with decreasing `lot` amounts of Dai.
 
 [![Flop](https://user-images.githubusercontent.com/5028/45409906-94bc1700-b6c4-11e8-9c11-06522211cc02.png)](https://user-images.githubusercontent.com/5028/45409906-94bc1700-b6c4-11e8-9c11-06522211cc02.png)
 

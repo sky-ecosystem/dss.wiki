@@ -85,6 +85,10 @@ Dai Glossary
 
 ## Auctions - flip,flop,flap.sol/Flipper,Flopper,Flapper
 
+- `flip`: collateral auction (selling collateral for stablecoins)
+- `flop`: debt auction (covering debt by inflating MKR and selling for stablecoins)
+- `flap`: surplus auction (selling stablecoins for MKR)
+
 - `lot`: quantity up for auction
 - `bid`: quantity being offered for the `lot`
 - `guy`: high bidder

@@ -18,13 +18,13 @@ Bid parameters
 
 ## Flap - surplus auction
 
-Flap is the simplest of the auctions, where surplus Dai is sold for MKR. Bidders complete for `lot` amount of Dai with increasing `bid` amounts of MKR.
+Flap is the simplest of the auctions, where surplus Dai is sold for MKR. Bidders complete for a fixed `lot` amount of Dai (`bump`) with increasing `bid` amounts of MKR.
 
 [![Flap](https://user-images.githubusercontent.com/5028/45409672-f465f280-b6c3-11e8-910a-5316a2b39309.png)](https://user-images.githubusercontent.com/5028/45409672-f465f280-b6c3-11e8-910a-5316a2b39309.png)
 
 ## Flop - debt auction
 
-Bidders complete with decreasing `lot` amounts of MKR for `bid` amount of Dai. On `kick` the `bid` is set to the flop auction lot size (`sump`) and `lot` is set to the largest uint (2^256).
+Bidders complete with decreasing `lot` amounts of MKR for a fixed `bid` amount of Dai. On `kick` the `bid` is set to the flop auction lot size (`sump`) and `lot` is set to the largest uint (2^256).
 
 [![Flop](https://user-images.githubusercontent.com/5028/45409906-94bc1700-b6c4-11e8-9c11-06522211cc02.png)](https://user-images.githubusercontent.com/5028/45409906-94bc1700-b6c4-11e8-9c11-06522211cc02.png)
 

@@ -57,6 +57,10 @@ Dai Glossary
 - `Line`: the total debt ceiling for all collateral types
 
 - `frob`: modify a CDP
+  - `lock`: transfer collateral into a CDP
+  - `free`: transfer collateral from a CDP
+  - `draw`: increase CDP debt, creating Dai
+  - `wipe`: decrease CDP debt, destroying Dai
 - `dink`: change in collateral
 - `dart`: change in debt
 - `calm`: whether the CDP remains under both collateral and total debt

@@ -87,6 +87,28 @@ Dai Glossary
 - `bite`: initiate liquidation of a CDP
 - `flip`: liquidate collateral from a CDP to cover a fixed quantity of debt
 
+
+## Settlement - heal.sol/Vow
+
+- `sin`: the debt queue
+- `Sin`: the total debt in the queue
+- `Woe`: the total non-queued non-auction debt 
+- `Ash`: the total on-auction debt
+- `Awe`: the total debt
+- `Joy`: the total surplus
+
+- `fess`: add debt to the queue
+- `flog`: realise debt from the queue
+- `wait`: length of the queue
+
+- `heal`: cancel out surplus and debt
+- `kiss`: cancel out surplus and on-auction debt
+
+- `sump`: debt auction lot size, i.e. the fixed debt quantity to be covered by any one debt auction
+- `bump`: surplus auction lot size, i.e. the fixed surplus quantity to be sold by any one surplus auction
+- `hump`: surplus buffer, must be exceeded before surplus auctions are possible
+
+
 ## Auctions - flip,flop,flap.sol/Flipper,Flopper,Flapper
 
 - `flip`: collateral auction (selling collateral for stablecoins)

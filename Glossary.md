@@ -5,6 +5,7 @@ Dai Glossary
 
 - `guy`: some address
 - `wad`: some quantity of tokens
+- `ray`: a fixed point integer, usually given by 10^27 decimal places.
 - `file`: administer some configuration value
 
 ### Auth
@@ -117,6 +118,7 @@ Dai Glossary
 
 - `lot`: quantity up for auction
 - `bid`: quantity being offered for the `lot`
+- `tab`: total dai to be raised (in `flip` auction)
 - `guy`: high bidder
 - `gal`: recipient of auction income
 - `ttl`: bid lifetime

@@ -50,8 +50,6 @@ Dai Glossary
 - `toll`: modify the collateral multiplier, creating / destroying
         corresponding collateral
 
-## CDP User Interface - pit.sol/Pit
-
 - `spot`: collateral price with safety margin, i.e. the maximum stablecoin
           allowed per unit of collateral
 - `line`: the debt ceiling for a specific collateral type
@@ -64,12 +62,11 @@ Dai Glossary
   - `wipe`: decrease CDP debt, destroying Dai
 - `dink`: change in collateral
 - `dart`: change in debt
-- `calm`: whether the CDP remains under both collateral and total debt
+- `calm`: true when the CDP remains under both collateral and total debt
           ceilings
-- `cool`: whether the stablecoin debt decreases
-- `firm`: whether the collateral balance increases
-- `safe`: whether the CDP remains under the maximum stablecoin debt for
-        the given collateral
+- `cool`: true when the stablecoin debt does not increase
+- `firm`: true when the collateral balance does not decrease
+- `safe`: true when the CDP's ratio of collateral to debt is above the collateral's liquidation ratio
 
 ## Stability Fees - jug.sol/Jug
 

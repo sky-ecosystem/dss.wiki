@@ -41,7 +41,6 @@ Dai Glossary
 - `flux`: transfer collateral between users
 - `move`: transfer stablecoin between users
 
-- `tune`: administer a CDP
 - `grab`: liquidate a CDP
 
 - `heal`: create / destroy equal quantities of stablecoin and anticoin

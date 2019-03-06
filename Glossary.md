@@ -60,13 +60,13 @@ Dai Glossary
   - `free`: transfer collateral from a CDP
   - `draw`: increase CDP debt, creating Dai
   - `wipe`: decrease CDP debt, destroying Dai
-- `dink`: change in collateral
-- `dart`: change in debt
-- `calm`: true when the CDP remains under both collateral and total debt
+  - `dink`: change in collateral
+  - `dart`: change in debt
+  - `calm`: true when the CDP remains under both collateral and total debt
           ceilings
-- `cool`: true when the stablecoin debt does not increase
-- `firm`: true when the collateral balance does not decrease
-- `safe`: true when the CDP's ratio of collateral to debt is above the collateral's liquidation ratio
+  - `cool`: true when the stablecoin debt does not increase
+  - `firm`: true when the collateral balance does not decrease
+  - `safe`: true when the CDP's ratio of collateral to debt is above the collateral's liquidation ratio
 
 ## Stability Fees - jug.sol/Jug
 

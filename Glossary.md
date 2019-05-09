@@ -77,8 +77,8 @@ Dai Glossary
   - `dart`: amount of stablecoin debt to exchange
 
 - `wish`: check whether an address is allowed to modify another address's gem or dai balance
-- `hope`: enable `wish` for a pair of addresses
-- `nope`: disable `wish` for a pair of addresses
+  - `hope`: enable `wish` for a pair of addresses
+  - `nope`: disable `wish` for a pair of addresses
 
 ## Stability Fees - jug.sol/Jug
 

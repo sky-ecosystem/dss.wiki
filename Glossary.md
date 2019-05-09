@@ -16,7 +16,7 @@ Dai Glossary
 - `rely`: allow an address to call authed methods
 - `deny`: disallow an address from calling authed methods
 
-## CDP Engine - vat.sol/Vat
+## CDP Engine - Vat
 
 - `CDP`: Collateralised Debt Position
 - `gem`: collateral tokens
@@ -79,7 +79,7 @@ Dai Glossary
   - `hope`: enable `wish` for a pair of addresses
   - `nope`: disable `wish` for a pair of addresses
 
-## Stability Fees - jug.sol/Jug
+## Stability Fees - Jug
 
 - `duty`: the stability fee
 - `base`: global stability fee
@@ -87,7 +87,7 @@ Dai Glossary
 
 - `drip`: determine the increase 
 
-## Liquidations - cat.sol/Cat
+## Liquidations - Cat
 
 - `mat`: the liquidation ratio
 - `chop`: the liquidation penalty
@@ -98,7 +98,7 @@ Dai Glossary
 - `flip`: liquidate collateral from a CDP to cover a fixed quantity of debt
 
 
-## Settlement - vow.sol/Vow
+## Settlement - Vow
 
 - `sin`: the debt queue
 - `Sin`: the total debt in the queue
@@ -119,7 +119,7 @@ Dai Glossary
 - `hump`: surplus buffer, must be exceeded before surplus auctions are possible
 
 
-## Auctions - {flip,flop,flap}.sol/Flipper,Flopper,Flapper
+## Auctions - Flipper,Flopper,Flapper
 
 - `flip`: collateral auction (selling collateral for stablecoins)
 - `flop`: debt auction (covering debt by inflating MKR and selling for stablecoins)

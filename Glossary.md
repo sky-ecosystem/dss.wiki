@@ -4,8 +4,9 @@ Dai Glossary
 ## General
 
 - `guy`, `usr`: some address
-- `wad`: some quantity of tokens
-- `ray`: a fixed point integer, usually given by 10^27 decimal places.
+- `wad`: some quantity of tokens, usually as a fixed point integer with 10^18 decimal places.
+- `ray`: a fixed point integer, with 10^27 decimal places.
+- `rad`: a fixed point integer, with 10^45 decimal places.
 - `file`: administer some configuration value
 
 ### Auth

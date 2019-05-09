@@ -52,8 +52,8 @@ Dai Glossary
 
 - `suck`: mint unbacked stablecoin
 
-- `spot`: collateral price with safety margin (_liquidation ratio_, or `mat`, i.e. the maximum stablecoin
-          allowed per unit of collateral)
+- `spot`: collateral price with safety margin, i.e. the maximum stablecoin
+          allowed per unit of collateral
 - `line`: the debt ceiling for a specific collateral type
 - `Line`: the total debt ceiling for all collateral types
 - `dust`: the minimum possible debt of a CDP

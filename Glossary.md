@@ -50,7 +50,7 @@ Dai Glossary
 - `toll`: modify the collateral multiplier, creating / destroying
         corresponding collateral
 
-- `suck`: mint unbacked stablecoin
+- `suck`: mint unbacked stablecoin (accounted for with `vice`)
 
 - `spot`: collateral price with safety margin, i.e. the maximum stablecoin
           allowed per unit of collateral
@@ -89,6 +89,7 @@ Dai Glossary
 
 ## Liquidations - cat.sol/Cat
 
+- `mat`: the liquidation ratio
 - `chop`: the liquidation penalty
 - `lump`: the liquidation quantity, i.e. the fixed debt quantity to be
           covered by any one liquidation event

@@ -50,8 +50,7 @@ Dai Glossary
 - `toll`: modify the collateral multiplier, creating / destroying
         corresponding collateral
 
-- `suck`: mint unbacked stablecoin (accounted for with `vice`. Can be used for future savings rate,
-          which must be counteracted, e.g. from `duty`)
+- `suck`: mint unbacked stablecoin
 
 - `spot`: collateral price with safety margin (_liquidation ratio_, or `mat`, i.e. the maximum stablecoin
           allowed per unit of collateral)

@@ -3,7 +3,7 @@ Dai Glossary
 
 ## General
 
-- `guy`: some address
+- `guy`, `usr`: some address
 - `wad`: some quantity of tokens
 - `ray`: a fixed point integer, usually given by 10^27 decimal places.
 - `file`: administer some configuration value
@@ -14,13 +14,16 @@ Dai Glossary
 - `ward`: an address that is allowed to call authed methods
 - `rely`: allow an address to call authed methods
 - `deny`: disallow an address from calling authed methods
+- `hope`: allow an address to call user function on their behalf
+- `nope`: disallow an address from calling user function on their behalf
+- `wish`: check whether an address is authorised to call on another address' behalf 
 
 ## CDP Engine - vat.sol/Vat
 
 - `CDP`: Collateralised Debt Position
 - `gem`: collateral tokens
 - `dai`: stablecoin tokens
-- `sin`: anticoin tokens
+- `sin`: anticoin tokens (debt in the system, not belonging to a specific CDP)
 
 - `ilk`: a collateral type
   - `rate`: stablecoin debt multiplier (accumulated stability fees)
@@ -35,7 +38,7 @@ Dai Glossary
   - `art`: stablecoin debt
 
 - `debt`: the total quantity of stablecoin
-- `vice`: the total quantity of anticoins
+- `vice`: the total quantity of unbacked stablecoin
 
 - `slip`: modify a user's collateral balance
 - `flux`: transfer collateral between users
@@ -49,10 +52,14 @@ Dai Glossary
 - `toll`: modify the collateral multiplier, creating / destroying
         corresponding collateral
 
-- `spot`: collateral price with safety margin, i.e. the maximum stablecoin
-          allowed per unit of collateral
+- `suck`: conjure unbacked stablecoin (accounted for with `vice`. Can be used for future savings rate,
+          which must be counteracted, e.g. from `duty`)
+
+- `spot`: collateral price with safety margin (_liquidation ratio_, or `mat`, i.e. the maximum stablecoin
+          allowed per unit of collateral)
 - `line`: the debt ceiling for a specific collateral type
 - `Line`: the total debt ceiling for all collateral types
+- `dust`: the minimum possible debt of a CDP
 
 - `frob`: modify a CDP
   - `lock`: transfer collateral into a CDP
@@ -67,10 +74,14 @@ Dai Glossary
   - `firm`: true when the collateral balance does not decrease
   - `safe`: true when the CDP's ratio of collateral to debt is above the collateral's liquidation ratio
 
+- `fork`: split a CDP - binary approval or splitting/merging CDP's
+  - `dink`: amount of collateral to exchange
+  - `dart`: amount of stablecoin debt to exchange
+
 ## Stability Fees - jug.sol/Jug
 
-- `tax`: the stability fee
-- `repo`: global stability fee
+- `duty`: the stability fee
+- `base`: global stability fee
 - `rho`: when this collateral type was last collected from
 
 - `drip`: determine the increase 

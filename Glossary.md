@@ -15,9 +15,6 @@ Dai Glossary
 - `ward`: an address that is allowed to call authed methods
 - `rely`: allow an address to call authed methods
 - `deny`: disallow an address from calling authed methods
-- `hope`: allow an address to call user function on their behalf
-- `nope`: disallow an address from calling user function on their behalf
-- `wish`: check whether an address is authorised to touch another users' `urn`
 
 ## CDP Engine - vat.sol/Vat
 
@@ -78,6 +75,10 @@ Dai Glossary
 - `fork`: split a CDP - binary approval or splitting/merging CDP's
   - `dink`: amount of collateral to exchange
   - `dart`: amount of stablecoin debt to exchange
+
+- `wish`: check whether an address is allowed to modify another address's gem or dai balance
+- `hope`: enable `wish` for a pair of addresses
+- `nope`: disable `wish` for a pair of addresses
 
 ## Stability Fees - jug.sol/Jug
 

@@ -16,14 +16,14 @@ Dai Glossary
 - `deny`: disallow an address from calling authed methods
 - `hope`: allow an address to call user function on their behalf
 - `nope`: disallow an address from calling user function on their behalf
-- `wish`: check whether an address is authorised to call on another address' behalf 
+- `wish`: check whether an address is authorised to touch another users' `urn`
 
 ## CDP Engine - vat.sol/Vat
 
 - `CDP`: Collateralised Debt Position
 - `gem`: collateral tokens
 - `dai`: stablecoin tokens
-- `sin`: anticoin tokens (debt in the system, not belonging to a specific CDP)
+- `sin`: anticoin tokens (system debt, not belonging to any `urn`)
 
 - `ilk`: a collateral type
   - `rate`: stablecoin debt multiplier (accumulated stability fees)
@@ -38,7 +38,7 @@ Dai Glossary
   - `art`: stablecoin debt
 
 - `debt`: the total quantity of stablecoin
-- `vice`: the total quantity of unbacked stablecoin
+- `vice`: the total quantity of system debt
 
 - `slip`: modify a user's collateral balance
 - `flux`: transfer collateral between users
@@ -46,7 +46,7 @@ Dai Glossary
 
 - `grab`: liquidate a CDP
 
-- `heal`: create / destroy equal quantities of stablecoin and anticoin
+- `heal`: create / destroy equal quantities of stablecoin and system debt (`vice`)
 
 - `fold`: modify the debt multiplier, creating / destroying corresponding debt
 - `toll`: modify the collateral multiplier, creating / destroying

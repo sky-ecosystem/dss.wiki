@@ -140,3 +140,24 @@ Dai Glossary
 - `tend`: make a bid, increasing the bid size
 - `dent`: make a bid, decreaseing the lot size
 - `deal`: claim a winning bid
+
+
+## Global Settlement - End
+- `when`: the time of settlement
+- `wait`: the length of processing cooldown (allowing `flap` auctions to resolve)
+- `debt`: outstanding stablecoin supply, including system surplus/deficit
+- `tag`: price per collateral type at time of settlement
+- `gap`: shortfall per collateral considering undercollateralised CDPs
+- `fix`: the cash price for an `ilk` (amount per stablecoin)
+- `bag`: untransferrable stablecoins ready to exchange for collateral
+- `out`: the amount of already exchanged stablecoin for a given address
+
+- `cage`: freeze system, cancel `flip`/`flop` auctions, start the cooldown period
+- `cage(ilk)`: sets the settlement price for an ilk
+- `skim`: cancels CDP debt, taking backing collateral but leaving excess
+- `skip`: optionally cancel live auctions
+- `free`: remove collateral from CDP
+- `thaw`: fixes the total outstanding supply of stablecoin
+- `flow`: calculates the `fix` price for an ilk, possibly adjusting `cage` price with surplus/deficit
+- `pack`: put some stablecoin into a `bag` in preparation for `cash`
+- `cash`: exchange some stablecoin from `bag` for a given `gem`, share proportional to `bag` size

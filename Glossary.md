@@ -145,7 +145,7 @@ Dai Glossary
 ## Global Settlement - End
 - `when`: the time of settlement
 - `wait`: the length of processing cooldown (allowing undercollateralised CDPs to be `skim`med)
-- `debt`: outstanding stablecoin supply, including system surplus/deficit
+- `debt`: outstanding stablecoin supply, after system surplus/deficit has been absorbed
 - `tag`: price per collateral type at time of settlement
 - `gap`: shortfall per collateral considering undercollateralised CDPs
 - `fix`: the cash price for an `ilk` (amount per stablecoin)

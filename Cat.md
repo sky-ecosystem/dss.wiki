@@ -1,6 +1,6 @@
 The Cat is responsible for confiscating unsafe Urns (`bite`) and sending seized collateral to auction (`flip`).
 
-When an Urn is below its liquidation ratio (unsafe), `bite` will confiscate collateral, up to the designated auction lot size `lump`. A CDP with an `ink` balance less than the auction lot size will have its balances zeroed. Unsafe CDPs with `ink` balances greater thank the auction lot size may be 'bitten' several times in order to return to a safe liquidation ratio.
+When an Urn is below its liquidation ratio (unsafe), `bite` will confiscate collateral, up to the designated auction lot size `lump`. A CDP with an `ink` balance less than the auction lot size will have its balances zeroed. Unsafe CDPs with `ink` balances greater than the auction lot size may be 'bitten' several times before returning to a safe liquidation ratio.
 
 The seized debt (`art`) is added to the [Vow](https://github.com/makerdao/dss/wiki/Vow) sin-queue and the locked collateral (`ink`) is moved to the Cat
 

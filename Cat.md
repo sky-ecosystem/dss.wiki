@@ -6,4 +6,4 @@ The seized debt (`art`) is added to the [Vow](https://github.com/makerdao/dss/wi
 
 The Cat calls `kick`, which creates a new `Bid`, and pulls the seized collateral to the [Flipper](https://github.com/makerdao/dss/wiki/Auctions) contract where it can be auctioned to the highest bidder. 
 
-[![Vow](https://user-images.githubusercontent.com/5028/58221786-e5ae0000-7d67-11e9-819b-25cdf09c6bc8.png)](https://user-images.githubusercontent.com/5028/58221786-e5ae0000-7d67-11e9-819b-25cdf09c6bc8.png)
+[![Vow](https://user-images.githubusercontent.com/5028/58223334-53a8f600-7d6d-11e9-8f65-464bfc337ff0.png)](https://user-images.githubusercontent.com/5028/58223334-53a8f600-7d6d-11e9-8f65-464bfc337ff0.png)

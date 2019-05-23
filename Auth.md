@@ -4,4 +4,4 @@ The contracts use a very simple multi-owner authentication system, where a contr
 
 ## Kovan deploy
 
-[![Auth](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)
+[![Auth](https://user-images.githubusercontent.com/5028/58217219-e2aa1400-7d55-11e9-8c17-20778065c5bc.png)](https://user-images.githubusercontent.com/5028/58217219-e2aa1400-7d55-11e9-8c17-20778065c5bc.png)

@@ -6,4 +6,4 @@ Once an Urn has been 'bitten' a collateral auction can be triggered via `flip`. 
 
 Kicking off a collateral auction via `flip` [moves](https://github.com/makerdao/dss/wiki/Gem) `lot` amount of collateral to the [Flipper](https://github.com/makerdao/dss/wiki/Fuss) and decrements `flips[id]` balances. 
 
-[![Vow](https://user-images.githubusercontent.com/5028/45413837-36943180-b6ce-11e8-8932-49949d305c20.png)](https://user-images.githubusercontent.com/5028/45413837-36943180-b6ce-11e8-8932-49949d305c20.png)
+[![Vow](https://user-images.githubusercontent.com/5028/58221786-e5ae0000-7d67-11e9-819b-25cdf09c6bc8.png)](https://user-images.githubusercontent.com/5028/58221786-e5ae0000-7d67-11e9-819b-25cdf09c6bc8.png)

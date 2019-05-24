@@ -33,7 +33,7 @@ Dai Glossary
 
 - `urn`: a specific CDP
   - `ink`: collateral balance
-  - `art`: stablecoin debt
+  - `art`: outstanding stablecoin debt
 
 - `debt`: the total quantity of stablecoin
 - `vice`: the total quantity of system debt

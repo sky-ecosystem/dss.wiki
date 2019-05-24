@@ -35,7 +35,7 @@ Dai Glossary
   - `ink`: collateral balance
   - `art`: outstanding stablecoin debt
 
-- `debt`: the total quantity of stablecoin
+- `debt`: the total quantity of stablecoin issued
 - `vice`: the total quantity of system debt
 
 - `slip`: modify a user's collateral balance

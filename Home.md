@@ -65,9 +65,9 @@
 
 ## [OSM](https://github.com/makerdao/osm/blob/master/src/osm.sol) - Oracle security module
 
-* **Read** - Get current valid price or fail
-* **Peek** - Get current price and validity
-* **Peep** - Get next price and validity
+* Read - Get current valid price or fail
+* Peek - Get current price and validity
+* Peep - Get next price and validity
 * **Poke** - Set next price if delay has elapsed
 
 ## [Pause](https://github.com/dapphub/ds-pause/blob/master/src/pause.sol) - System governance

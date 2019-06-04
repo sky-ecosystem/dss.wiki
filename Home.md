@@ -82,7 +82,7 @@
 
 ## [Vow](https://github.com/makerdao/dss/blob/master/src/vow.sol) - Liquidations manager
 
-* Fess - Push bad debt to the flip auctions queue
+* Fess - Push bad debt to the auctions queue
 * **Flog** - Release queued debt for auction
 * **Heal** - Optimise debt buffer (vat.heal)
 * **Kiss** - Release on-auction debt and Heal (vat.heal)

@@ -57,6 +57,19 @@
 
 * **Drip** - Trigger stability fee accumulation (vat.fold)
 
+## [Median](https://github.com/makerdao/median/blob/master/src/median.sol) - Price oracle
+
+* **Read** - Get valid price or fail
+* **Peek** - Get price and validity
+* **Poke** - Set price from white-listed feed providers
+
+## [OSM](https://github.com/makerdao/osm/blob/master/src/osm.sol) - Oracle security module
+
+* **Read** - Get current valid price or fail
+* **Peek** - Get current price and validity
+* **Peep** - Get next price and validity
+* **Poke** - Set next price if delay has elapsed
+
 ## [Pause](https://github.com/dapphub/ds-pause/blob/master/src/pause.sol) - System governance
 
 * Plot - Schedule a plan
@@ -88,13 +101,3 @@
 * **Kiss** - Release on-auction debt and Heal (vat.heal)
 * **Flap** - Trigger a surplus auction (flapper.kick)
 * **Flop** - Trigger a defecit auction (flopper.kick)
-
-
-
-
-
-
-
-
-
-

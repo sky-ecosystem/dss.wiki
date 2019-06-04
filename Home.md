@@ -2,8 +2,7 @@
 
 [![MCD-calls](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)
 
-MCD Actions
-===
+# Actions
 
 ## [Cat](https://github.com/makerdao/dss/blob/master/src/cat.sol) - Liquidator
 
@@ -89,7 +88,6 @@ MCD Actions
 * **Kiss** - Release on-auction debt and Heal (vat.heal)
 * **Flap** - Trigger a surplus auction (flapper.kick)
 * **Flop** - Trigger a defecit auction (flopper.kick)
-
 
 
 

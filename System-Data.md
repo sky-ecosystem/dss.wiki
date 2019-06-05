@@ -29,7 +29,7 @@ Vow.hump       Surplus buffer       [rad]
 
 ## Collateral types
 
-`Ilk` records hold configuration parameters, latest spot price, and total debt issued against a given collateral type (e.g. `ETH-A`). 
+`Ilk` records hold configuration parameters, latest spot price, and total debt issued for any given collateral type (e.g. `ETH-A`). 
 
 * **Art**  - Total debt backed by this `Ilk` (DAI)
 * **rate** - Gem Dai exchange rate

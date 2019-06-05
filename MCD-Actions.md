@@ -1,3 +1,5 @@
+[![MCD-calls](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)
+
 ## [Cat](https://github.com/makerdao/dss/blob/master/src/cat.sol) - Liquidator
 
 * **Bite** - Trigger liquidation of an unsafe Cdp (vat.grab)

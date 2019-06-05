@@ -19,7 +19,7 @@ Vat.gem[ilk][user]    // Free collateral (Gem)
 
 ## Dai - Collateral-backed debt
 
-Cdp debt is accounted for in the `Vat` as `Dai`.
+Cdp debt balances are accounted for in the `Vat` as `Dai`.
 
 ```
 Vat.dai[user]         // Dai balance for a given user (Dai)

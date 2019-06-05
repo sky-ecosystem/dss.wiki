@@ -27,7 +27,7 @@ Vow.hump       Surplus buffer       [rad]
 ```
 
 
-## Collateral type config
+## Collateral types
 
 `Ilk` records hold configuration parameters, latest spot price, and total debt issued against a given collateral type (e.g. `ETH-A`). 
 

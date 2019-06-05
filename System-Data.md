@@ -1,8 +1,4 @@
-# MCD Data
-
-System configuration, `Ilk` configuration, aggregated balances and the bad-debt queue. 
-
-## System Config
+# MCD System Data
 
 System level configuration is set per-module and updatable via `file` actions, which are authed to `DSPause`. 
 

@@ -3,7 +3,7 @@
 `Urn` records hold current Cdp state for a given user (`address`) and collateral type (`Ilk`)
 
 * **ink** - Locked collateral (Gem)
-* **art** - Debt issued (Dai)
+* **art** - Debt on issue (Dai)
 
 ```
 Vat.urns[ilk][user] 

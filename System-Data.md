@@ -1,4 +1,4 @@
-# MCD System Data
+#System config
 
 System level configuration is set per-module and updatable via `file` actions, which are authed to `DSPause`. 
 

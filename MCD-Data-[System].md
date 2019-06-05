@@ -1,4 +1,4 @@
-## Module config
+## System config
 
 System level configuration is set per-module and updatable via `file` actions, which are authed to `DSPause`. 
 
@@ -25,8 +25,6 @@ Vow.sump       Flop fixed lot size  [rad]
 Vow.bump       Flap fixed lot size  [rad]
 Vow.hump       Surplus buffer       [rad]
 ```
-
-
 ## Collateral types
 
 `Ilk` records store configuration parameters, latest spot price, and total debt issued for any given collateral type (e.g. `ETH-A`). 

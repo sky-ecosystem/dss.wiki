@@ -84,6 +84,11 @@
 
 ## [Vat](https://github.com/makerdao/dss/blob/master/src/vat.sol) - User balances
 
+* **Hope** - Permit `flux` and `move` 
+* **Nope** - Deny `flux` and `move` 
+* **Slip** - Add and remove Gem
+* **Move** - Transfer Dai
+* **Flux** - Transfer Gem
 * **Frob** - Cdp Management
 * **Fork** - Transfer Cdp balances
 * Grab - Seize Cdp balances 

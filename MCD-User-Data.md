@@ -35,7 +35,7 @@ Pot.pie[user]         // Savings Dai balance for a given user
 
 ## Sin - Bad debt
 
-Un-backed debt - debt seized from liquidated Cdps is accounted for in the `Vat` as `Sin`. (In practice, the `Vow` is the only user with a non-zero Sin balance.)
+Un-backed debt i.e. debt seized from liquidated Cdps is accounted for in the `Vat` as `Sin`. (In practice, the `Vow` is the only user with a non-zero Sin balance.)
 
 * **sin** - 
 

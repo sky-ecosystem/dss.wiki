@@ -78,6 +78,8 @@
 
 ## [Pot](https://github.com/makerdao/dss/blob/master/src/pot.sol) - Dai savings
 
+* **Join** - Add Dai to the Pot
+* **Exit** - Remove Dai from the Pot
 * **Drip** - Trigger savings accumulation (vat.suck)
 
 ## [Spotter](https://github.com/makerdao/dss/blob/master/src/vow.sol) - Price relayer

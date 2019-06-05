@@ -86,7 +86,7 @@
 
 * **Hope** - Permit `flux` and `move` 
 * **Nope** - Deny `flux` and `move` 
-* **Slip** - Add and remove Gem
+* Slip - Add and remove Gem
 * **Move** - Transfer Dai
 * **Flux** - Transfer Gem
 * **Frob** - Cdp Management

@@ -1,3 +1,3 @@
 # Architecture
 
-[![MCD-calls](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)](https://user-images.githubusercontent.com/5028/58217074-3ec06880-7d55-11e9-91e2-c9bec7172bc4.png)
+[![MCD-calls](https://user-images.githubusercontent.com/1408372/64442552-3a625600-d08d-11e9-8f34-ff0051538ebc.png)](https://user-images.githubusercontent.com/1408372/64442552-3a625600-d08d-11e9-8f34-ff0051538ebc.png)

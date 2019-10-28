@@ -78,7 +78,7 @@
 * **Exit** - Remove Dai from the Pot
 * **Drip** - Trigger savings accumulation (vat.suck)
 
-## [Spotter](https://github.com/makerdao/dss/blob/master/src/vow.sol) - Price relayer
+## [Spotter](https://github.com/makerdao/dss/blob/master/src/spot.sol) - Price relayer
 
 * **Poke** - Update the spot price for a given Ilk (vat.file)
 

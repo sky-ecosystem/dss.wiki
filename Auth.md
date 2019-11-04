@@ -2,6 +2,6 @@ The contracts use a very simple multi-owner authentication system, where a contr
 
 [![Wards](https://user-images.githubusercontent.com/5028/45518831-ef5d8c00-b806-11e8-8da9-647546382a8f.png)](https://user-images.githubusercontent.com/5028/45518831-ef5d8c00-b806-11e8-8da9-647546382a8f.png)
 
-## System
+## System Auth
 
-![Auth](https://user-images.githubusercontent.com/32653033/67513965-e7a72280-f669-11e9-8fc5-9f38a916491e.png)
+![Auth 2](https://user-images.githubusercontent.com/32653033/68166227-b7943500-ff2f-11e9-9806-ca205a14d3e3.png)

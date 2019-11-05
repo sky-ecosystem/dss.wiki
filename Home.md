@@ -1,3 +1,3 @@
-# Architecture
+# System Architecture
 
-[![MCD-calls](https://user-images.githubusercontent.com/1408372/64442552-3a625600-d08d-11e9-8f34-ff0051538ebc.png)](https://user-images.githubusercontent.com/1408372/64442552-3a625600-d08d-11e9-8f34-ff0051538ebc.png)
+![MCD System](https://user-images.githubusercontent.com/32653033/68246592-18cb0f80-ffe7-11e9-9a20-a3ab79047586.png)

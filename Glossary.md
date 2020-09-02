@@ -93,7 +93,7 @@ Dai Glossary
 - `chop`: the liquidation penalty
 - `dunk`: the liquidation quantity, i.e. the fixed debt quantity to be
           covered by any one liquidation event
-- `box`: an upper limit on the total DAI needed to cover the debt and penalty fees on all active auctions.
+- `box`: an upper limit on the total DAI needed to cover the debt and penalty fees on all active auctions
 
 - `bite`: initiate liquidation of a CDP
 - `flip`: liquidate collateral from a CDP to cover a fixed quantity of debt
@@ -134,6 +134,7 @@ Dai Glossary
 - `ttl`: bid lifetime
 - `beg`: minimum bid increase
 - `tau`: maximum auction duration
+- `claw`: reduces the amount of litter in the Cat's box
 - `end`: when the auction will finish
 
 - `kick`: start an auction

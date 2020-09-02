@@ -91,8 +91,9 @@ Dai Glossary
 
 - `mat`: the liquidation ratio
 - `chop`: the liquidation penalty
-- `lump`: the liquidation quantity, i.e. the fixed debt quantity to be
+- `dunk`: the liquidation quantity, i.e. the fixed debt quantity to be
           covered by any one liquidation event
+- `box`: an upper limit on the total DAI needed to cover the debt and penalty fees on all active auctions.
 
 - `bite`: initiate liquidation of a CDP
 - `flip`: liquidate collateral from a CDP to cover a fixed quantity of debt

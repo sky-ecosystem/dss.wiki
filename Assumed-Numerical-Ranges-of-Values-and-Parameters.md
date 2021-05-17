@@ -1,0 +1,43 @@
+# Background
+
+As a consequence of using finite-precision arithmetic, the contracts in this repository will only work well if the magnitudes of various values are within reasonable bounds. This document defines what these boundaries are _intended_ to be; i.e. any contract that performs incorrectly (for example, reverting due to an overflow or arriving at an inaccurate result due to round-off error) for input values that are all within the ranges given here should be considered flawed. These values are subject to revision and may be overly-conservative (i.e. the system may in fact function correctly even when some values stray from these ranges).
+
+# Notation
+Ranges are given in the form:
+```
+Lower_Bound <= Quantity <= Upper_Bound
+```
+Rarely, strict inequality (`<` instead of `<=`) may apply to one or both of the bounds.
+
+Some ranges will depend wholly or partially on the upper and/or lower bounds of other quantities. The notation `L(Quantity)` will denote the lower bound of `Quantity`, and the notation `U(Quantity)` will denote the upper bound of `Quantity`.
+
+# Bounds
+
+## 1. Implementation-Independent Values
+
+These are quantities that would exist regardless of the implementation of the system, and are expressed in human-friendly units.
+
+### 1.1 Total DAI Market Cap (US Dollars)
+```
+10^-2 <= Total_DAI_MC_Dollars <= 10^14
+```
+
+### 1.2 Per-Token Collateral Price (in US Dollars)
+```
+10^-6 <= PerToken_Collateral_Price_Dollars <= 10^12
+```
+
+### 1.3 DAI Price (in US Dollars)
+This is the actual price DAI trades at on the open market, and determines the value reported by any oracle 
+```
+0.5 <= DAI_Price_Dollars <= 2
+```
+
+### 1.4 Total DAI Supply
+```
+L(Total_DAI_MC_Dollars) / U(DAI_Price_Dollars) <= Total_DAI_Supply <= U(Total_DAI_MC_Dollars) / L(DAI_Price_Dollars)
+```
+Substituting values, we obtain:
+```
+0.005 <= Total_DAI_Supply <= 2 * 10^14
+```

@@ -41,3 +41,16 @@ Substituting values, we obtain:
 ```
 0.005 <= Total_DAI_Supply <= 2 * 10^14
 ```
+
+## 2. Implementation-Dependent Values
+
+These are quantities defined in the specific smart contracts found in this repository. Most of the bounds are at least partially derived from the system-independent values, and all non-integer expressions should be assumed to be truncated to the nearest integer.
+
+### 2.1 `Vat.debt`
+```
+L(Total_DAI_Supply) * 10^45 <= Vat.debt <= U(Total_DAI_Supply) * 10^45
+```
+Substituting values, we obtain:
+```
+5 * 10^42 <= Vat.debt <= 2 * 10^69
+```

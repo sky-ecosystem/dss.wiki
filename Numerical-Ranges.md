@@ -46,11 +46,79 @@ Substituting values, we obtain:
 
 These are quantities defined in the specific smart contracts found in this repository. Most of the bounds are at least partially derived from the system-independent values, and all non-integer expressions should be assumed to be truncated to the nearest integer.
 
-### 2.1 `Vat.debt`
+### 2.1 Spotter
+
+#### 2.1.1 `Spotter.par`
+Currently, we are not interested in considering values of `Spotter.par` that deviate from unity (in fixed-point representation).
+```
+10^27 <= Spotter.par <= 10^27
+```
+
+#### 2.1.2 `Spotter.Ilk.mat`
+```
+10^27 <= Spotter.Ilk.mat <= 10^31
+```
+
+### 2.2 Vat
+
+#### 2.2.1 `Vat.debt`
 ```
 L(Total_DAI_Supply) * 10^45 <= Vat.debt <= U(Total_DAI_Supply) * 10^45
 ```
 Substituting values, we obtain:
 ```
 5 * 10^42 <= Vat.debt <= 2 * 10^69
+```
+
+#### 2.2.2 `Vat.vice`
+```
+0 <= Vat.vice <= Vat.debt
+```
+
+#### 2.2.3 `Vat.Line`
+```
+0 <= Vat.Line <= 2^256 - 1
+```
+
+#### 2.2.4 `Vat.Ilk.rate`
+Upper bound derived by assuming a 50% APY for 50 years.
+```
+10^27 <= Vat.Ilk.rate <= 6.4 * 10^35
+```
+
+#### 2.2.5 `Vat.Ilk.Art`
+```
+0 <= Vat.Ilk.Art <= Vat.debt / L(Vat.Ilk.rate)
+```
+Substituting values, we obtain:
+```
+0 <= Vat.Ilk.Art <= Vat.debt / 10^27
+```
+
+#### 2.2.6 `Vat.Ilk.spot`
+```
+( 10^81 * L(PerToken_Collateral_Price_Dollars) ) / ( U(Spotter.par) * U(Spotter.Ilk.mat) )
+<=
+Vat.Ilk.spot
+<=
+( 10^81 * U(PerToken_Collateral_Price_Dollars) ) / ( L(Spotter.par) * L(Spotter.Ilk.mat) )
+```
+Substituting values:
+```
+10^17 <= Vat.Ilk.spot <= 10^39
+```
+
+#### 2.2.7 `Vat.Ilk.line`
+```
+0 <= Vat.Ilk.line <= 2^256 - 1
+```
+
+#### 2.2.8 `Vat.Ilk.dust`
+Strict inequality on lower bound is intentional.
+```
+0 < Vat.Ilk.dust <= 10^5 / L(DAI_Price_Dollars)
+```
+Substituting values:
+```
+0 < Vat.Ilk.dust <= 2 * 10^5
 ```

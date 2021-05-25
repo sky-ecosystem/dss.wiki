@@ -159,4 +159,6 @@ Substituting:
 
 ### 2.3 Jug
 
-#### 
+#### `Jug.Ilk.duty`
+
+#### `Jug.Ilk.rho`

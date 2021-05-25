@@ -84,7 +84,11 @@ Substituting values, we obtain:
 
 #### 2.2.2 `Vat.vice`
 ```
-0 <= Vat.vice <= Vat.debt
+0 <= Vat.vice <= U(Vat.debt)
+```
+Substituting:
+```
+0 <= Vat.vice <= 2 * 10^59
 ```
 
 #### 2.2.3 `Vat.Line`

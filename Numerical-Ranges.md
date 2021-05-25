@@ -11,11 +11,18 @@ Rarely, strict inequality (`<` instead of `<=`) may apply to one or both of the 
 
 Some ranges will depend wholly or partially on the upper and/or lower bounds of other quantities. The notation `L(Quantity)` will denote the lower bound of `Quantity`, and the notation `U(Quantity)` will denote the upper bound of `Quantity`.
 
+Constants:
+```
+WAD = 10^18
+RAY = 10^27
+RAD = 10^45
+```
+
 # Bounds
 
 ## 1. Implementation-Independent Values
 
-These are quantities that would exist regardless of the implementation of the system, and are expressed in human-friendly units.
+These are quantities that would exist regardless of the implementation of the system, and are expressed 18 decimal fixed-point notation for convenience.
 
 ### 1.1 Total DAI Market Cap (US Dollars)
 ```
@@ -40,6 +47,11 @@ L(Total_DAI_MC_Dollars) / U(DAI_Price_Dollars) <= Total_DAI_Supply <= U(Total_DA
 Substituting values, we obtain:
 ```
 0.005 <= Total_DAI_Supply <= 2 * 10^14
+```
+
+### 1.5 ERC20 totalSupply
+```
+0 <= ERC20_totalSupply <= 10^20 * WAD
 ```
 
 ## 2. Implementation-Dependent Values
@@ -88,11 +100,11 @@ Upper bound derived by assuming a 50% APY for 50 years.
 
 #### 2.2.5 `Vat.Ilk.Art`
 ```
-0 <= Vat.Ilk.Art <= Vat.debt / L(Vat.Ilk.rate)
+0 <= Vat.Ilk.Art <= U(Vat.debt) / L(Vat.Ilk.rate)
 ```
 Substituting values, we obtain:
 ```
-0 <= Vat.Ilk.Art <= Vat.debt / 10^27
+0 <= Vat.Ilk.Art <= 2 * 10^42
 ```
 
 #### 2.2.6 `Vat.Ilk.spot`
@@ -122,3 +134,25 @@ Substituting values:
 ```
 0 < Vat.Ilk.dust <= 2 * 10^5
 ```
+
+#### 2.2.9 `Vat.Urn.ink`
+```
+0 <= Vat.Urn.ink <= ERC20_totalSupply
+```
+Substituting:
+```
+0 <= Vat.Urn.ink <= 10^20 * WAD
+```
+
+#### 2.2.10 `Vat.Urn.art`
+```
+0 <= Vat.Urn.art <= U(Vat.Ilk.Art)
+```
+Substituting:
+```
+0 <= Vat.Urn.art <= 2 * 10^42
+```
+
+### 2.3 `Jug`
+
+#### 

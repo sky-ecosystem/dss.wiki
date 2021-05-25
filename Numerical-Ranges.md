@@ -166,6 +166,24 @@ Substituting:
 0 <= Vat.gem[u] <= 10^38
 ```
 
+#### 2.2.12 `Vat.dai[u]`
+```
+0 <= Vat.dai[u] <= U(Vat.debt)
+```
+Substituting:
+```
+0 <= Vat.dai[u] <= 2 * 10^59
+```
+
+#### 2.2.13 `Vat.sin[u]`
+```
+0 <= Vat.sin[u] <= U(Vat.vice)
+```
+Substituting:
+```
+0 <= Vat.sin[u] <= 2 * 10^59
+```
+
 ### 2.3 Jug
 
 #### `Jug.Ilk.duty`

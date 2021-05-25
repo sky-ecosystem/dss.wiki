@@ -24,29 +24,29 @@ RAD = 10^45
 
 These are quantities that would exist regardless of the implementation of the system, and are expressed 18 decimal fixed-point notation for convenience.
 
-### 1.1 Total DAI Market Cap (US Dollars)
+### 1.1 Total DAI Market Cap (US Dollars as 18 decimal fixed point)
 ```
-10^-2 <= Total_DAI_MC_Dollars <= 10^14
-```
-
-### 1.2 Per-Token Collateral Price (in US Dollars)
-```
-10^-6 <= PerToken_Collateral_Price_Dollars <= 10^12
+10^16 <= Total_DAI_MC_Dollars <= 10^32
 ```
 
-### 1.3 DAI Price (in US Dollars)
+### 1.2 Per-Token Collateral Price (US Dollars as 18 decimal fixed point)
+```
+10^12 <= PerToken_Collateral_Price_Dollars <= 10^30
+```
+
+### 1.3 DAI Price (in US Dollars as 18 decimal fixed point)
 This is the actual price DAI trades at on the open market, and determines the value reported by any oracle 
 ```
-0.5 <= DAI_Price_Dollars <= 2
+5 * 10^17 <= DAI_Price_Dollars <= 2 * 10^18
 ```
 
-### 1.4 Total DAI Supply
+### 1.4 Total DAI Supply (18 decimal fixed point)
 ```
-L(Total_DAI_MC_Dollars) / U(DAI_Price_Dollars) <= Total_DAI_Supply <= U(Total_DAI_MC_Dollars) / L(DAI_Price_Dollars)
+WAD * L(Total_DAI_MC_Dollars) / U(DAI_Price_Dollars) <= Total_DAI_Supply <= WAD * U(Total_DAI_MC_Dollars) / L(DAI_Price_Dollars)
 ```
 Substituting values, we obtain:
 ```
-0.005 <= Total_DAI_Supply <= 2 * 10^14
+5 * 10^15 <= Total_DAI_Supply <= 2 * 10^32
 ```
 
 ### 1.5 ERC20 totalSupply
@@ -75,11 +75,11 @@ Currently, we are not interested in considering values of `Spotter.par` that dev
 
 #### 2.2.1 `Vat.debt`
 ```
-L(Total_DAI_Supply) * 10^45 <= Vat.debt <= U(Total_DAI_Supply) * 10^45
+L(Total_DAI_Supply) * RAY <= Vat.debt <= U(Total_DAI_Supply) * RAY
 ```
 Substituting values, we obtain:
 ```
-5 * 10^42 <= Vat.debt <= 2 * 10^69
+5 * 10^42 <= Vat.debt <= 2 * 10^59
 ```
 
 #### 2.2.2 `Vat.vice`
@@ -109,11 +109,11 @@ Substituting values, we obtain:
 
 #### 2.2.6 `Vat.Ilk.spot`
 ```
-( 10^81 * L(PerToken_Collateral_Price_Dollars) ) / ( U(Spotter.par) * U(Spotter.Ilk.mat) )
+( RAY * RAY * 10^9 * L(PerToken_Collateral_Price_Dollars) ) / ( U(Spotter.par) * U(Spotter.Ilk.mat) )
 <=
 Vat.Ilk.spot
 <=
-( 10^81 * U(PerToken_Collateral_Price_Dollars) ) / ( L(Spotter.par) * L(Spotter.Ilk.mat) )
+( RAY * RAY * 10^9 * U(PerToken_Collateral_Price_Dollars) ) / ( L(Spotter.par) * L(Spotter.Ilk.mat) )
 ```
 Substituting values:
 ```

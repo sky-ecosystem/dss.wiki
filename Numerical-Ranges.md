@@ -145,7 +145,7 @@ Substituting values:
 ```
 Substituting:
 ```
-0 <= Vat.Urn.ink <= 10^20 * WAD
+0 <= Vat.Urn.ink <= 10^38
 ```
 
 #### 2.2.10 `Vat.Urn.art`
@@ -155,6 +155,15 @@ Substituting:
 Substituting:
 ```
 0 <= Vat.Urn.art <= 2 * 10^42
+```
+
+#### 2.2.11 `Vat.gem[u]`
+```
+0 <= Vat.gem[u] <= U(ERC20_totalSupply)
+```
+Substituting:
+```
+0 <= Vat.gem[u] <= 10^38
 ```
 
 ### 2.3 Jug

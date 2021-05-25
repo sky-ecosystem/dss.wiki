@@ -187,5 +187,13 @@ Substituting:
 ### 2.3 Jug
 
 #### `Jug.Ilk.duty`
+100% APY
+```
+10^27 <= duty <= 1000000022535216018065179047
+```
 
 #### `Jug.Ilk.rho`
+From MCD launch to 50 years in the future.
+```
+1574092804 <= Jug.Ilk.rho <= 3151972804
+```

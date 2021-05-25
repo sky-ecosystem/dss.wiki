@@ -153,6 +153,6 @@ Substituting:
 0 <= Vat.Urn.art <= 2 * 10^42
 ```
 
-### 2.3 `Jug`
+### 2.3 Jug
 
 #### 

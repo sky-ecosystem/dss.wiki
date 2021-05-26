@@ -200,9 +200,13 @@ From MCD launch to 50 years in the future.
 
 ### 2.4 Pot
 
-#### `Pot.pie[u]`
+#### 2.4.1 `Pot.chi`
+Upper bound derived by assuming a 50% APY for 50 years.
+```
+10^27 <= Vat.Ilk.rate <= 64 * 10^34
+```
 
-#### `Pot.Pie`
+#### 2.4.2 `Pot.Pie`
 ```
 0 <= Pot.Pie <= U(Vat.debt) / L(Pot.chi)
 ```
@@ -211,16 +215,23 @@ Substituting:
 0 <= Pot.Pie <= 2 * 10^32
 ```
 
-#### `Pot.dsr`
+#### 2.4.3 `Pot.pie[u]`
+```
+0 <= Pot.pie[u] <= U(Pot.Pie)
+```
+Substituting:
+```
+0 <= Pot.pie[u] <= 2 * 10^32
+```
+
+#### 2.4.4 `Pot.dsr`
 UB is 100% APY
 ```
 RAY <= Pot.dsr <= 1000000022535216018065179047
 ```
 
-#### `Pot.chi`
-Upper bound derived by assuming a 50% APY for 50 years.
+#### 2.4.5 `Pot.rho`
+From MCD launch to 50 years in the future.
 ```
-10^27 <= Vat.Ilk.rate <= 64 * 10^34
+1574092804 <= Pot.rho <= 3151972804
 ```
-
-#### `Pot.rho`

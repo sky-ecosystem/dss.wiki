@@ -187,7 +187,7 @@ Substituting:
 ### 2.3 Jug
 
 #### `Jug.Ilk.duty`
-100% APY
+UB is 100% APY
 ```
 10^27 <= duty <= 1000000022535216018065179047
 ```
@@ -205,6 +205,10 @@ From MCD launch to 50 years in the future.
 #### `Pot.Pie`
 
 #### `Pot.dsr`
+UB is 100% APY
+```
+RAY <= Pot.dsr <= 1000000022535216018065179047
+```
 
 #### `Pot.chi`
 

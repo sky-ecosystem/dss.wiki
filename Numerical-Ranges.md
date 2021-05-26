@@ -197,3 +197,15 @@ From MCD launch to 50 years in the future.
 ```
 1574092804 <= Jug.Ilk.rho <= 3151972804
 ```
+
+### 2.4 Pot
+
+#### `Pot.pie[u]`
+
+#### `Pot.Pie`
+
+#### `Pot.dsr`
+
+#### `Pot.chi`
+
+#### `Pot.rho`

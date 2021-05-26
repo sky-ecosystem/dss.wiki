@@ -203,6 +203,13 @@ From MCD launch to 50 years in the future.
 #### `Pot.pie[u]`
 
 #### `Pot.Pie`
+```
+0 <= Pot.Pie <= U(Vat.debt) / L(Pot.chi)
+```
+Substituting:
+``
+0 <= Pot.Pie <= 2 * 10^32
+```
 
 #### `Pot.dsr`
 UB is 100% APY

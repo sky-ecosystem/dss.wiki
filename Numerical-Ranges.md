@@ -51,7 +51,35 @@ Substituting values, we obtain:
 
 ### 1.5 ERC20 totalSupply
 ```
-0 <= ERC20_totalSupply <= 10^20 * WAD
+0 < ERC20_totalSupply <= 10^20 * WAD == 10^38
+```
+
+### 1.6 MKR Market Cap Dollars (in 18 decimal fixed point)
+Estimating via collateral value about 1.5x DAI MC, and MKR market cap about 2x collateral value for security.
+```
+3 * L(Total_DAI_MC_Dollars) <= MKR_MC_Dollars <= 3 * U(Total_DAI_MC_Dollars)
+```
+Substituting:
+```
+3 * 10^16 <= MKR_MC_Dollars <= 3 * 10^32
+```
+
+### 1.7 MKR totalSupply (in 18 decimal fixed point)
+```
+10^21 <= MKR_totalSupply <= U(ERC20_totalSupply)
+```
+Substituting
+```
+10^15 <= MKR_totalSupply <= 10^38
+```
+
+### 1.8 MKR Price Dollars (in 18 decimal fixed point)
+```
+WAD * L(MKR_MC_Dollars) / U(MKR_totalSupply) <= MKR_Price_Dollars <= WAD * U(MKR_MC_Dollars) / L(MKR_totalSupply)
+```
+Substituting:
+```
+1 <= MKR_Price_Dollars <= 3 * 10^29
 ```
 
 ## 2. Implementation-Dependent Values

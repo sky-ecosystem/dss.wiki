@@ -257,6 +257,13 @@ Substituting:
 ```
 
 #### `Vow.Ash`
+```
+0 <= Vow.Ash <= U(Vat.vice)
+```
+Substituting:
+```
+0 <= Vow.Ash <= 2 * 10^59
+```
 
 #### `Vow.wait`
 

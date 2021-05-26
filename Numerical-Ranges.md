@@ -211,7 +211,7 @@ Upper bound derived by assuming a 50% APY for 50 years.
 0 <= Pot.Pie <= U(Vat.debt) / L(Pot.chi)
 ```
 Substituting:
-``
+```
 0 <= Pot.Pie <= 2 * 10^32
 ```
 

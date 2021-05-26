@@ -239,8 +239,22 @@ From MCD launch to 50 years in the future.
 ### Vow
 
 #### `Vow.sin[t]`
+```
+0 <= Vow.sin[t] <= U(Vat.vice)
+```
+Substituting:
+```
+0 <= Vow.sin[t] <= 2 * 10^59
+```
 
 #### `Vow.Sin`
+```
+0 <= Vow.Sin <= U(Vat.vice)
+```
+Substituting:
+```
+0 <= Vow.Sin <= 2 * 10^59
+```
 
 #### `Vow.Ash`
 

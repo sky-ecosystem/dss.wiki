@@ -266,6 +266,10 @@ Substituting:
 ```
 
 #### `Vow.wait`
+Between 1 hour and 28 days.
+```
+3600 <= Vow.wait <= 2419200
+```
 
 #### `Vow.dump`
 

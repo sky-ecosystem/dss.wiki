@@ -99,7 +99,7 @@ Substituting:
 #### 2.2.4 `Vat.Ilk.rate`
 Upper bound derived by assuming a 50% APY for 50 years.
 ```
-10^27 <= Vat.Ilk.rate <= 6.4 * 10^35
+10^27 <= Vat.Ilk.rate <= 64 * 10^34
 ```
 
 #### 2.2.5 `Vat.Ilk.Art`
@@ -211,5 +211,9 @@ RAY <= Pot.dsr <= 1000000022535216018065179047
 ```
 
 #### `Pot.chi`
+Upper bound derived by assuming a 50% APY for 50 years.
+```
+10^27 <= Vat.Ilk.rate <= 64 * 10^34
+```
 
 #### `Pot.rho`

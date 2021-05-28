@@ -54,32 +54,9 @@ Substituting values, we obtain:
 0 < ERC20_totalSupply <= 10^20 * WAD == 10^38
 ```
 
-### 1.6 MKR Market Cap Dollars (in 18 decimal fixed point)
-Estimating via collateral value about 1.5x DAI MC, and MKR market cap about 2x collateral value for security.
+### 1.6 MKR Price DAI (in 18 decimal fixed point)
 ```
-3 * L(Total_DAI_MC_Dollars) <= MKR_MC_Dollars <= 3 * U(Total_DAI_MC_Dollars)
-```
-Substituting:
-```
-3 * 10^16 <= MKR_MC_Dollars <= 3 * 10^32
-```
-
-### 1.7 MKR totalSupply (in 18 decimal fixed point)
-```
-10^21 <= MKR_totalSupply <= U(ERC20_totalSupply)
-```
-Substituting
-```
-10^15 <= MKR_totalSupply <= 10^38
-```
-
-### 1.8 MKR Price Dollars (in 18 decimal fixed point)
-```
-WAD * L(MKR_MC_Dollars) / U(MKR_totalSupply) <= MKR_Price_Dollars <= WAD * U(MKR_MC_Dollars) / L(MKR_totalSupply)
-```
-Substituting:
-```
-1 <= MKR_Price_Dollars <= 3 * 10^29
+10^16 <= MKR_Price_DAI <= 10^24
 ```
 
 ## 2. Implementation-Dependent Values
@@ -300,8 +277,18 @@ Between 1 hour and 28 days.
 ```
 
 #### `Vow.dump`
+```
+L(Vow.sump) / U(MKR_Price_DAI) / 10^9 <= Vow.dump <= U(Vow.sump) / L(MKR_Price_DAI) / 10^9
+```
+Substituting:
+```
+10^13 <= Vow.dump <= 10^34
+```
 
 #### `Vow.sump`
+```
+10^46 <= Vow.sump <= 10^51
+```
 
 #### `Vow.bump`
 

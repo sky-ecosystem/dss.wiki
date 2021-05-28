@@ -241,9 +241,9 @@ From MCD launch to 50 years in the future.
 1574092804 <= Pot.rho <= 3151972804
 ```
 
-### Vow
+### 2.5 Vow
 
-#### `Vow.sin[t]`
+#### 2.5.1 `Vow.sin[t]`
 ```
 0 <= Vow.sin[t] <= U(Vat.vice)
 ```
@@ -252,7 +252,7 @@ Substituting:
 0 <= Vow.sin[t] <= 2 * 10^59
 ```
 
-#### `Vow.Sin`
+#### 2.5.2 `Vow.Sin`
 ```
 0 <= Vow.Sin <= U(Vat.vice)
 ```
@@ -261,7 +261,7 @@ Substituting:
 0 <= Vow.Sin <= 2 * 10^59
 ```
 
-#### `Vow.Ash`
+#### 2.5.3 `Vow.Ash`
 ```
 0 <= Vow.Ash <= U(Vat.vice)
 ```
@@ -270,13 +270,18 @@ Substituting:
 0 <= Vow.Ash <= 2 * 10^59
 ```
 
-#### `Vow.wait`
+#### 2.5.4 `Vow.wait`
 Between 1 hour and 28 days.
 ```
 3600 <= Vow.wait <= 2419200
 ```
 
-#### `Vow.dump`
+#### 2.5.5 `Vow.sump`
+```
+10^46 <= Vow.sump <= 10^51
+```
+
+#### 2.5.6 `Vow.dump`
 ```
 L(Vow.sump) / U(MKR_Price_DAI) / 10^9 <= Vow.dump <= U(Vow.sump) / L(MKR_Price_DAI) / 10^9
 ```
@@ -285,11 +290,24 @@ Substituting:
 10^13 <= Vow.dump <= 10^34
 ```
 
-#### `Vow.sump`
+#### 2.5.7 `Vow.bump`
 ```
-10^46 <= Vow.sump <= 10^51
+10^46 <= Vow.bump <= 10^51
 ```
 
-#### `Vow.bump`
-
-#### `Vow.hump`
+#### 2.5.8 `Vow.hump`
+```
+0 <= Vow.hump <= RAY * U(Total_DAI_Supply) / 100
+```
+Substituting:
+```
+0 <= Vow.hump <= 2 * 10^57
+```
+### Cat
+### Dog
+### Flipper
+### Clipper
+### StairstepExponentialDecrease
+### Flapper
+### Flopper
+### End

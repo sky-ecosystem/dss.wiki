@@ -322,8 +322,31 @@ Substituting:
 ```
 
 #### `Dog.Ilk.dirt`
+```
+0 <= Dog.Ilk.dirt <= Dog.Ilk.hole
+```
+Substituting:
+```
+0 <= Dog.Ilk.dirt <= 2 * 10^59
+```
+
 #### `Dog.Hole`
+```
+0 <= Dog.Hole <= U(Vat.debt)
+```
+Substituting:
+```
+0 <= Dog.Hole <= 2 * 10^59
+```
+
 #### `Dog.Dirt`
+```
+0 <= Dog.Dirt <= U(Dog.Hole)
+```
+Substituting:
+```
+0 <= Dog.Dirt <= 2 * 10^59
+```
 
 ### Flipper
 ### Clipper

@@ -304,7 +304,27 @@ Substituting:
 0 <= Vow.hump <= 2 * 10^57
 ```
 ### Cat
+
 ### Dog
+#### `Dog.Ilk.chop`
+0 to 20% liquidation penalty.
+```
+10^18 <= Dog.Ilk.chop <= 12 * 10^17
+```
+
+#### `Dog.Ilk.hole`
+```
+0 <= Dog.Ilk.hole <= U(Vat.debt)
+```
+Substituting:
+```
+0 <= Dog.Ilk.hole <= 2 * 10^59
+```
+
+#### `Dog.Ilk.dirt`
+#### `Dog.Hole`
+#### `Dog.Dirt`
+
 ### Flipper
 ### Clipper
 ### StairstepExponentialDecrease

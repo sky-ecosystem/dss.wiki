@@ -305,6 +305,50 @@ Substituting:
 ```
 ### Cat
 
+#### `Cat.Ilk.chop`
+0 to 20% liquidation penalty.
+```
+10^18 <= Cat.Ilk.chop <= 12 * 10^17
+```
+
+#### `Cat.Ilk.lump` (deprecated)
+Strict lower bound intentional.
+```
+0 < Cat.Ilk.lump <= 10^6 * WAD * U(DAI_Price_Dollars) / L(PerToken_Collateral_Price_Dollars
+```
+Substituting:
+```
+0 < Cat.Ilk.lump <= 2 * 10^30
+```
+
+#### `Cat.Ilk.dunk`
+Strict lower bound intentional.
+```
+0 < Cat.Ilk.dunk <= 10^6 * RAD
+```
+Substituting:
+```
+0 < Cat.Ilk.dunk <= 10^51
+```
+
+#### `Cat.box`
+```
+0 <= Cat.box <= U(Vat.debt)
+```
+Substituting:
+```
+0 <= Cat.box <= 2 * 10^59
+```
+
+#### `Cat.litter`
+```
+0 <= Cat.litter <= U(Cat.box)
+```
+Substituting:
+```
+0 <= Cat.litter <= 2 * 10^59
+```
+
 ### Dog
 #### `Dog.Ilk.chop`
 0 to 20% liquidation penalty.

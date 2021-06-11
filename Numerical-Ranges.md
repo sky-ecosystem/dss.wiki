@@ -496,7 +496,24 @@ Substituting:
 ```
 
 #### `Clipper.Sale.tab`
+Strict lower bound intentional.
+```
+0 < Clipper.Sale.tab <= U(Vat.debt)
+```
+Substituting:
+```
+0 < Clipper.Sale.tab <= 2 * 10^59
+```
+
 #### `Clipper.Sale.lot`
+Strict lower bound intentional.
+```
+0 < Clipper.Sale.lot <= U(Clipper.Sale.tab) * U(DAI_Price_Dollars) / ( L(PerToken_Collateral_Price_Dollars) * RAY )
+```
+Substituting:
+```
+0 < Clipper.Sale.lot <= 4 * 10^38
+```
 
 #### `Clipper.Sale.tic`
 Nov 1st 2019 to Nov 1st 2069

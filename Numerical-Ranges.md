@@ -418,8 +418,26 @@ Substituting:
 ```
 
 #### `Flipper.beg`
+Strict lower bound intentional.
+```
+WAD < Flipper.beg <= 11 * 10^17
+```
+
 #### `Flipper.ttl`
+5 minutes to max auction lifetime.
+```
+360 <= Flipper.ttl <= U(Flipper.tau)
+```
+Substituting:
+```
+360 <= Flipper.ttl <= 2592000
+```
+
 #### `Flipper.tau`
+One hour to one month.
+```
+3600 <= Flipper.tau <= 2592000
+```
 
 #### `Flipper.kicks`
 Upper bound is roughly a million auctions per day for 50 years.

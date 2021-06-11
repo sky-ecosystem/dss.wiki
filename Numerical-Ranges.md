@@ -137,11 +137,11 @@ Substituting values:
 #### 2.2.8 `Vat.Ilk.dust`
 Strict inequality on lower bound is intentional.
 ```
-0 < Vat.Ilk.dust <= 10^5 / L(DAI_Price_Dollars)
+0 < Vat.Ilk.dust <= 10^5 * RAD * WAD / L(DAI_Price_Dollars)
 ```
 Substituting values:
 ```
-0 < Vat.Ilk.dust <= 2 * 10^5
+0 < Vat.Ilk.dust <= 2 * 10^50
 ```
 
 #### 2.2.9 `Vat.Urn.ink`
@@ -486,6 +486,15 @@ RAY / 100 <= Clipper.cusp <= 99 * RAY / 100
 #### `Clipper.chip`
 #### `Clipper.tip`
 #### `Clipper.chost`
+Strict lower bound intentional.
+```
+L(Vat.Ilk.dust) * L(Dog.Ilk.chop) / WAD < Clipper.chost <= U(Vat.Ilk.dust) * U(Dog.Ilk.chop) / WAD
+```
+Substituting:
+```
+0 < Clipper.chost <= 24 * 10^49
+```
+
 #### `Clipper.Sale.tab`
 #### `Clipper.Sale.lot`
 

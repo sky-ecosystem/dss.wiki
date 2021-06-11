@@ -393,6 +393,40 @@ Substituting:
 ```
 
 ### Flipper
+
+#### `Flipper.Bid.bid`
+```
+0 <= Flipper.Bid.bid <= U(Flipper.Bid.tab)
+```
+Substituting:
+```
+0 <= Flipper.Bid.bid <= 12 * 10^50
+```
+
+#### `Flipper.Bid.lot`
+#### `Flipper.Bid.tic`
+#### `Flipper.Bid.end`
+
+#### `Flipper.Bid.tab`
+Strict lower bound intentional.
+```
+0 < Flipper.Bid.tab <= U(Cat.Ilk.dunk) * U(Cat.Ilk.chop) / WAD
+```
+Substituting:
+```
+0 < Flipper.Bid.tab <= 12 * 10^50
+```
+
+#### `Flipper.beg`
+#### `Flipper.ttl`
+#### `Flipper.tau`
+
+#### `Flipper.kicks`
+Upper bound is roughly a million auctions per day for 50 years.
+```
+0 < Flipper.kicks <= 2 * 10^10
+```
+
 ### Clipper
 ### StairstepExponentialDecrease
 ### Flapper

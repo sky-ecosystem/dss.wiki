@@ -464,6 +464,46 @@ Upper bound is roughly a million auctions per day for 50 years.
 ```
 
 ### Clipper
+
+#### `Clipper.buf`
+1x to 3x OSM price
+```
+RAY <= Clipper.buf <= 3 * RAY
+```
+
+#### `Clipper.tail`
+5 minutes to 1 month
+```
+360 <= Clipper.tail <= 2592000
+```
+
+#### `Clipper.cusp`
+1% to 99%
+```
+RAY / 100 <= Clipper.cusp <= 99 * RAY / 100
+```
+
+#### `Clipper.chip`
+#### `Clipper.tip`
+#### `Clipper.chost`
+#### `Clipper.Sale.tab`
+#### `Clipper.Sale.lot`
+
+#### `Clipper.Sale.tic`
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= Clipper.Sale.tic <= 3150489600
+```
+
+#### `Clipper.Sale.top`
+```
+L(PerToken_Collateral_Price_Dollars) * L(Clipper.buf) / WAD <= Clipper.Sale.top <= U(PerToken_Collateral_Price_Dollars) * U(Clipper.buf) / WAD
+```
+Substituting:
+```
+10^19 <= Clipper.Sale.top <= 3 * 10^39
+```
+
 ### StairstepExponentialDecrease
 ### Flapper
 ### Flopper

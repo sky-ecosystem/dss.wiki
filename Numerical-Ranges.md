@@ -404,8 +404,26 @@ Substituting:
 ```
 
 #### `Flipper.Bid.lot`
+Strict lower bound intentional
+```
+0 < Flipper.Bid.lot <= U(Cat.Ilk.dunk) * U(DAI_Price_Dollars) / ( L(PerToken_Collateral_Price_Dollars) * RAY )
+```
+Substituting:
+```
+0 < Flipper.Bid.lot <= 2 * 10^30
+```
+
 #### `Flipper.Bid.tic`
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= Flipper.Bid.tic <= 3150489600
+```
+
 #### `Flipper.Bid.end`
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= Flipper.Bid.tic <= 3150489600
+```
 
 #### `Flipper.Bid.tab`
 Strict lower bound intentional.

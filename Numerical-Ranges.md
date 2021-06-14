@@ -422,7 +422,7 @@ Nov 1st 2019 to Nov 1st 2069
 #### `Flipper.Bid.end`
 Nov 1st 2019 to Nov 1st 2069
 ```
-1572566400 <= Flipper.Bid.tic <= 3150489600
+1572566400 <= Flipper.Bid.end <= 3150489600
 ```
 
 #### `Flipper.Bid.tab`
@@ -543,5 +543,37 @@ Substituting:
 ```
 
 ### Flapper
+#### `Flapper.Bid.bid`
+Assuming a floor MKR price of about 0.001 DAI.
+```
+0 <= Flapper.Bid.lot <= U(Flapper.Bid.lot) / (10^15 * 10^9)
+```
+Substituting:
+```
+0 <= Flapper.Bid.lot <= 10^26
+```
+
+#### `Flapper.Bid.lot`
+```
+0 < Flapper.Bid.lot <= 10^6 * RAD
+```
+
+#### `Flapper.Bid.tic`
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= Flapper.Bid.tic <= 3150489600
+```
+
+#### `Flapper.Bid.end`
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= Flipper.Bid.end <= 3150489600
+```
+
+#### `Flapper.beg`
+#### `Flapper.ttl`
+#### `Flapper.tau`
+#### `Flapper.kicks`
+
 ### Flopper
 ### End

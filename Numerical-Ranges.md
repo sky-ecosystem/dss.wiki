@@ -591,8 +591,33 @@ WAD < Flapper.beg <= 11 * 10^17
 #### `Flapper.kicks`
 Upper bound is roughly a million auctions per day for 50 years.
 ```
-0 < Flipper.kicks <= 2 * 10^10
+0 < Flapper.kicks <= 2 * 10^10
 ```
 
 ### Flopper
+#### `Flopper.Bid.bid`
+#### `Flopper.Bid.lot`
+#### `Flopper.Bid.tic`
+#### `Flopper.Bid.end`
+#### `Flopper.beg`
+#### `Flopper.pad`
+
+#### `Flopper.ttl`
+1 minute to max auction lifetime.
+```
+60 <= Flopper.ttl <= U(Flapper.tau)
+```
+
+#### `Flopper.tau`
+5 minutes to one month.
+```
+360 <= Flopper.tau <= 2592000
+```
+
+#### `Flopper.kicks`
+Upper bound is roughly a million auctions per day for 50 years.
+```
+0 < Flopper.kicks <= 2 * 10^10
+```
+
 ### End

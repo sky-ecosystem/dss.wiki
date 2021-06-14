@@ -544,13 +544,13 @@ Substituting:
 
 ### Flapper
 #### `Flapper.Bid.bid`
-Assuming a floor MKR price of about 0.001 DAI.
+Assuming a floor MKR price of 0.001 DAI.
 ```
-0 <= Flapper.Bid.lot <= U(Flapper.Bid.lot) / (10^15 * 10^9)
+0 <= Flapper.Bid.bid <= U(Flapper.Bid.lot) / (10^15 * 10^9)
 ```
 Substituting:
 ```
-0 <= Flapper.Bid.lot <= 10^26
+0 <= Flapper.Bid.bid <= 10^26
 ```
 
 #### `Flapper.Bid.lot`
@@ -596,11 +596,44 @@ Upper bound is roughly a million auctions per day for 50 years.
 
 ### Flopper
 #### `Flopper.Bid.bid`
+```
+0 < Flopper.Bid.bid <= 10^6 * RAD
+```
+
 #### `Flopper.Bid.lot`
+Assuming a floor MKR price of 0.001 DAI.
+```
+0 <= Flopper.Bid.lot <= U(Flopper.Bid.bid) / (10^15 * 10^9)
+```
+Substituting:
+```
+0 <= Flopper.Bid.lot <= 10^26
+
+```
+
 #### `Flopper.Bid.tic`
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= Flopper.Bid.tic <= 3150489600
+```
+
 #### `Flopper.Bid.end`
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= Flopper.Bid.end <= 3150489600
+```
+
 #### `Flopper.beg`
+Strict lower bound intentional.
+```
+WAD < Flopper.beg <= 11 * 10^17
+```
+
 #### `Flopper.pad`
+Strict lower bound intentional.
+```
+WAD < Flapper.pad <= 4 * 10^18
+```
 
 #### `Flopper.ttl`
 1 minute to max auction lifetime.

@@ -442,9 +442,9 @@ WAD < Flipper.beg <= 11 * 10^17
 ```
 
 #### `Flipper.ttl`
-5 minutes to max auction lifetime.
+1 minute to max auction lifetime.
 ```
-360 <= Flipper.ttl <= U(Flipper.tau)
+60 <= Flipper.ttl <= U(Flipper.tau)
 ```
 Substituting:
 ```
@@ -452,9 +452,9 @@ Substituting:
 ```
 
 #### `Flipper.tau`
-One hour to one month.
+5 minutes to one month.
 ```
-3600 <= Flipper.tau <= 2592000
+360 <= Flipper.tau <= 2592000
 ```
 
 #### `Flipper.kicks`
@@ -567,13 +567,32 @@ Nov 1st 2019 to Nov 1st 2069
 #### `Flapper.Bid.end`
 Nov 1st 2019 to Nov 1st 2069
 ```
-1572566400 <= Flipper.Bid.end <= 3150489600
+1572566400 <= Flapper.Bid.end <= 3150489600
 ```
 
 #### `Flapper.beg`
+Strict lower bound intentional.
+```
+WAD < Flapper.beg <= 11 * 10^17
+```
+
 #### `Flapper.ttl`
+1 minute to max auction lifetime.
+```
+60 <= Flapper.ttl <= U(Flapper.tau)
+```
+
 #### `Flapper.tau`
+5 minutes to one month.
+```
+360 <= Flapper.tau <= 2592000
+```
+
 #### `Flapper.kicks`
+Upper bound is roughly a million auctions per day for 50 years.
+```
+0 < Flipper.kicks <= 2 * 10^10
+```
 
 ### Flopper
 ### End

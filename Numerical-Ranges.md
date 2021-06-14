@@ -531,6 +531,17 @@ Substituting:
 ```
 
 ### StairstepExponentialDecrease
+#### `StairstepExponentialDecrease.step`
+15 sec to 10 min
+```
+15 <= StairstepExponentialDecrease.step <= 600
+```
+
+#### `StairstepExponentialDecrease.cut`
+```
+0 < StairstepExponentialDecrase.cut < RAY
+```
+
 ### Flapper
 ### Flopper
 ### End

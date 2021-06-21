@@ -654,3 +654,77 @@ Upper bound is roughly a million auctions per day for 50 years.
 ```
 
 ### End
+#### End.when
+Nov 1st 2019 to Nov 1st 2069
+```
+1572566400 <= End.when <= 3150489600
+```
+
+#### End.wait
+Up to one week.
+```
+0 <= End.wait <= 14515200
+```
+
+#### End.debt
+```
+L(Vat.debt) < End.debt <= U(Vat.debt)
+```
+Substituting:
+```
+5 * 10^42 < End.debt <= 2 * 10^59
+```
+
+#### Eng.tag[i]
+```
+L(Spotter.par) * WAD / U(PerToken_Collateral_Price_Dollars) <= End.tag[i] <= U(Spotter.par) * WAD / L(PerToken_Collateral_Price_Dollars)
+```
+Substituting:
+```
+10^15 <= End.tag[i] <= 10^33
+```
+
+#### End.gap[i]
+```
+0 <= End.gap[i] <= U(Vat.debt) / (10^9 * L(PerToken_Collateral_Price_Dollars))
+```
+Substituting:
+```
+0 <= End.gap[i] <= 2 * 10^38
+```
+
+#### End.Art[i]
+```
+0 <= End.Art[i] <= U(Vat.debt) / L(Vat.Ilk.rate)
+```
+Substituting:
+```
+0 <= End.Art[i] <= 2 * 10^32
+```
+
+#### End.fix[i]
+```
+0 < End.fix[i] <= U(End.tag[i])
+```
+Substituting:
+```
+0 < End.fix[i] <= 10^33
+```
+
+#### End.bag[u]
+```
+0 <= End.bag[u] <= U(Vat.debt) / RAY
+```
+Substituting:
+```
+0 <= End.bag[u] <= 2 * 10^32
+```
+
+#### End.out[i][u]
+```
+0 <= End.out[i][u] <= U(Vat.debt) / (10^9 * L(PerToken_Collateral_Price_Dollars))
+```
+Substituting:
+```
+0 <= End.out[i][u] <= 2 * 10^38
+```
